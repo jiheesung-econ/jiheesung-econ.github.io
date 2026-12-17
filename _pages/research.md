@@ -8,6 +8,7 @@ author_profile: true
 ### Publications
 * **"Persistence in the benefits of foreign ownership: Evidence from divestment"**  
   *Review of International Economics*, Vol. 32(5), 2024, pp. 2105–2138.
+  [[Journal Link]](https://onlinelibrary.wiley.com/doi/abs/10.1111/roie.12767)
 
 ### Working Papers
 * **"The Impact of Eco-Industrial Parks on Air Quality and Infant Health: Evidence from South Korea"**  

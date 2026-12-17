@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "JIHEE SUNG"
+title: "Economics"
 author_profile: true
 redirect_from: 
   - /about/

@@ -10,8 +10,8 @@ redirect_from:
 Welcome! I am a Ph.D. candidate in the Department of Economics at the University at Albany (SUNY).
 
 ### Research Interests
-* Applied Microeconomics
 * Industrial Organization
+* Applied Microeconomics
 * Health Economics
 
 ### Contact

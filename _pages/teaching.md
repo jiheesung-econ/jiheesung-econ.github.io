@@ -13,5 +13,5 @@ author_profile: true
 
 
 ### Teaching Assistant, Ewha Womans University
-* Mathematics for Economics (Undergraduate), 2017
-* Microeconomics (Undergraduate), 2016–2017
+* Mathematics for Economics
+* Microeconomics

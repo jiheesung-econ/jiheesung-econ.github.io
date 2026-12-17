@@ -17,6 +17,7 @@ author_profile: true
 * **"Motherhood wage discrimination in South Korea"**
 
 ### Conference and Seminar Presentations
+* Center for Aging and Policy Studies Annual Conference (Syracuse)
 * New York State Economics Association's 78th Annual Conference (Rochester)
 
 ### Research Experience
